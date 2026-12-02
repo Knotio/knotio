@@ -1,6 +1,6 @@
 # Knotio 项目总览
 
-> **Knotio** 是一个统一 AI 网关（AI Gateway），由 PathWeave 更名而来。
+> **Knotio** 是一个统一 AI 网关（AI Gateway）。
 >
 > 仓库地址：`https://github.com/Knotio/knotio.git`
 >

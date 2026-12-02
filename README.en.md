@@ -1,6 +1,6 @@
 # Knotio Project Overview
 
-> **Knotio** is a unified AI Gateway, renamed from PathWeave.
+> **Knotio** is a unified AI Gateway.
 >
 > Repository: `https://github.com/Knotio/knotio.git`
 >

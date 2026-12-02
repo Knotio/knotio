@@ -76,7 +76,7 @@
 
 ## 本仓库
 
-Knotio 是一个统一 AI 网关（由 PathWeave 更名而来），核心是「桥」与「自适应算法」：
+Knotio 是一个统一 AI 网关，核心是「桥」与「自适应算法」：
 多协议入口（OpenAI Chat / Responses / Anthropic Messages / Gemini）↔ 多上游 LLM 提供商，
 `auto` 模型按四策略自适应调度，WASM 插件（Extism）作为上游接入手段。
 
