@@ -1,0 +1,13 @@
+# IDE / 编辑器辅助目录
+.opencode
+.trae
+.workbuddy
+
+# 临时目录
+tmp
+
+# 开发文档与原始设计（不提交，非正式发布文档）
+doc
+
+# Rust 构建产物
+target/
