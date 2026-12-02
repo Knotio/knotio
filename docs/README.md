@@ -1,11 +1,11 @@
-# Pages
+# Docs
 
-本目录用于存放 Knotio 项目的静态页面，承载官网、文档站等对外发布的静态站点内容。
+本目录是 Knotio 项目的正式发布文档，同时作为 GitHub Pages 的发布源（publishing source）。
 
 ## 结构
 
 ```text
-pages/
+docs/
   README.md   本说明文件
 ```
 
