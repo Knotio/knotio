@@ -9,5 +9,8 @@ tmp
 # 开发文档与原始设计（不提交，非正式发布文档）
 doc
 
+# GitHub Pages 站点（独立仓库 knotio.github.io 管理，不作为主仓库内容提交）
+docs
+
 # Rust 构建产物
 target/
